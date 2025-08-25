@@ -1,0 +1,19 @@
+button {
+    background-color: dodgerblue;
+    color: white;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+    width: 65px;
+    }
+    
+
+    #remove-button {
+        background-color: dodgerblue;
+        color: white;
+        border: none;
+        padding: 6px;
+        cursor: pointer;
+        width: 80px;
+        margin-left: 20px;
+        }

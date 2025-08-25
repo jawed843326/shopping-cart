@@ -1,0 +1,18 @@
+<div class="app-top-bar">
+    <a routerLink="/products" id="home-button" style="text-decoration: none;">
+        <p id="store-name">My Store</p></a>
+        
+    <div *ngIf="isUserLoggedIn" style="width: 130px;display: flex;justify-content: space-between;align-items: center;">
+        <a routerLink="/cart" id="cart-button">
+            <button class="checkout-button">
+                <i class="fas fa-shopping-cart"></i>
+                <span>Checkout</span>
+                <span *ngIf="cartItemCount" class="badge">{{cartItemCount}}</span>
+            </button>
+        </a>
+        <div class="profile-container" (mouseenter)="showProfile()" (mouseleave)="hideProfile()">
+            <img src="assets/panda.jpeg" alt="User Profile" class="profile-img">
+            <app-user-profile *ngIf="isProfileVisible" style="margin-top: -31px;" (loggedOut)="hideProfile()"></app-user-profile>
+        </div>
+    </div>
+</div>

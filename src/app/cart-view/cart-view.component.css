@@ -1,0 +1,41 @@
+button {
+    background-color: dodgerblue;
+    color: white;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+    width: 65px;
+}
+
+#clear-button {
+    background-color: rgb(255, 30, 30);
+    color: white;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+    width: 65px;
+    height: 30px;
+    margin-left: 20px;
+    margin-top: 12px;
+}
+
+.form-style {
+    width: 30%;
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    margin-top: 20px;
+
+    button {
+        margin-top: 19px;
+    }
+
+    #name {
+        margin-top: 10px;
+        margin-left: 14px
+    }
+
+    #address {
+        margin-top: 10px;
+    }
+}

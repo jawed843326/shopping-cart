@@ -1,0 +1,19 @@
+.product-card {
+    h2 {
+        color: dodgerblue;
+    }
+    .product-buttons {
+        width: 10%;
+        display: flex;
+        justify-content: space-between;
+        button {
+        background-color: dodgerblue;
+        color: white;
+        border: none;
+        padding: 6px;
+        cursor: pointer;
+        width: 65px;
+        }
+    }
+}
+

@@ -1,0 +1,62 @@
+.app-top-bar {
+    background-color: dodgerblue;
+    display: flex;
+    justify-content: space-between;
+    #store-name {
+        margin-left: 12px;
+        font-size: larger;  
+        color: white;
+    }
+    .checkout-button {
+        background-color: white;
+        padding: 6px;height: fit-content;
+        margin-top: 0px;
+        margin-right: 0px;
+        color: dodgerblue;
+        cursor: pointer;
+        border: none;
+    }
+    i {
+        margin-right: 5px;
+    }
+      
+      .badge {
+      
+        position: absolute;
+        top: 15px;
+        right: 17px;
+        width: 15px;
+        height: 15px;
+        background-color: red;
+        border-radius: 50%;
+        display: inline-block;
+        color: white;
+        margin-right: 25px;
+      
+      }
+
+      .profile-container {
+        position: relative;
+        height: 50px;
+        width: 30px; 		
+ 		height: 30px;
+ 		margin-top: 0px;
+		margin-right: 3px;
+      }
+      
+      .profile-img {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+      
+      app-user-profile {
+        position: absolute;
+        top: 60px;
+        right: 0;
+      }
+      
+}
+
+

@@ -1,0 +1,10 @@
+<p>Products</p>
+<div *ngFor="let product of getProducts()" class="product-card">
+    <a [title]="product.name" [routerLink]="['/products', product.id]" style="text-decoration: none;"><h2>{{ product.name }}</h2></a>
+    <p>Decription : {{ product.description }}</p>
+    <!-- <p>Price: {{ product.price | currency : 'INR'}}</p> -->
+    <div class="product-buttons">
+        <button (click)="share(product)">Share</button>
+        <app-procuct-alert [product]="product" (notify)="onNotify($event)"></app-procuct-alert>
+    </div>
+</div>

@@ -1,0 +1,12 @@
+<div>
+    <h2>Product Details</h2>
+    <div *ngIf="product">
+        <h3>{{ product.name }}</h3>
+        <h4>{{ product.price | currency : 'INR' }}</h4>
+        <p>{{ product.description }}</p>
+    </div>
+    <div class="add-remove-button">
+        <button (click)="addToCart(product)">+ Add</button>
+    <button id = 'remove-button' (click)="removeFromCart(product?.id)">+ Remove</button>
+    </div>
+</div>
